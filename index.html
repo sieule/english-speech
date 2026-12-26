@@ -2,23 +2,57 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Chuyển đổi văn bản và phiên âm tiếng Anh</title>
     <link rel="shortcut icon" href="/images/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h2>Chuyển đổi văn bản và phiên âm tiếng Anh</h2>
-        <input type="text" id="inputText" placeholder="Nhập văn bản tiếng Anh hoặc IPA">
-        <select id="accent">
-            <option value="us">Tiếng Anh (Mỹ)</option>
-            <option value="uk">Tiếng Anh (Anh)</option>
+    <a href="/" class="home-btn" title="Home">
+        <span aria-hidden="true">🏠</span>
+        <span data-i18n="button_home">Về trang chủ</span>
+    </a>
+
+    <div class="lang-selector">
+        <label for="langSelect" data-i18n="lang_label">Ngôn ngữ</label>
+        <select id="langSelect">
+            <option value="vi">Tiếng Việt</option>
+            <option value="en">English</option>
+            <option value="ja">日本語</option>
         </select>
-        <button onclick="convert()">Chuyển đổi</button>
-        <input type="text" id="outputText" placeholder="Kết quả" readonly>
     </div>
+
+    <main class="container">
+        <h1 data-i18n="heading">Chuyển đổi văn bản và phiên âm tiếng Anh</h1>
+
+        <div class="form-group">
+            <label for="accent" class="accent-label">🌐 Accent</label>
+            <div class="select-wrap">
+                <select id="accent">
+                    <option value="us" data-i18n="accent_us">Tiếng Anh (Mỹ)</option>
+                    <option value="uk" data-i18n="accent_uk">Tiếng Anh (Anh)</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <input type="text" id="inputText"
+                   autocomplete="off" spellcheck="false"
+                   data-i18n-placeholder="placeholder_input"
+                   placeholder="Nhập văn bản tiếng Anh hoặc IPA">
+        </div>
+
+        <button id="convert-button" class="btn btn-primary"
+                data-i18n="button_convert">Chuyển đổi</button>
+
+        <div class="form-group">
+            <input type="text" id="outputText" class="output-input" readonly
+                   data-i18n-placeholder="placeholder_output"
+                   placeholder="Kết quả">
+        </div>
+    </main>
+
     <script src="script.js"></script>
 </body>
 </html>
