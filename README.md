@@ -4,7 +4,7 @@ A simple, interactive web tool that converts between English text and its IPA (I
 
 ## 🚀 Live Demo
 
-Check out the live demo: [https://www.sieu.io.vn/github/english-speech](https://www.sieu.io.vn/github/english-speech)
+Check out the live demo: [https://sieu.io.vn/github/english-speech/](https://sieu.io.vn/github/english-speech/)
 
 ## ✨ Features
 
@@ -14,6 +14,7 @@ Check out the live demo: [https://www.sieu.io.vn/github/english-speech](https://
 - **Real-Time Results** – View the IPA transcription instantly after clicking the convert button
 - **Clean Interface** – Minimal, user-friendly design with a clear layout
 - **Responsive** – Works on desktop, tablet, and mobile devices
+- **Multi-language Support (VI/EN/JA):** Fully localized in Vietnamese, English, and Japanese with instant, reload-free switching, persistent user preferences (`localStorage`), and embedded translation dictionaries for maximum performance.
 
 ## 🛠️ Technologies Used
 
@@ -39,7 +40,7 @@ english-speech/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/lemasieu/english-speech.git
+   git clone https://github.com/sieule/english-speech.git
    ```
 2. **Navigate to the project folder**
    ```bash
@@ -81,6 +82,25 @@ Contributions are welcome! Feel free to submit a Pull Request or open an Issue.
 3. Commit your changes (`git commit -m 'Add some amazing feature'`)
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
+
+### 🛠️ For Developers (How to add/edit translations)
+To add a new language or modify existing text:
+1. Open the `script.js` file.
+2. Locate the `DEFAULT_TRANSLATIONS` object.
+3. Add a new language key (e.g., `fr` for French) and provide the translations for all keys. 
+   *Example:*
+   ```javascript
+   const DEFAULT_TRANSLATIONS = {
+     vi: { /* ... */ },
+     en: { /* ... */ },
+     ja: { /* ... */ },
+     // Add new language here:
+     fr: {
+       page_title: "...",
+       // ... other keys
+     }
+   };
+   ```
 
 ## 📄 License
 
